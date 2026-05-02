@@ -1,0 +1,64 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# --- Gradle ---
+.gradle/
+build/
+app/build/
+
+# --- IntelliJ/Android Studio ---
+.idea/
+*.iml
+*.iws
+*.ipr
+/out/
+.navigation/
+
+# --- Local configuration (SENSITIVE) ---
+local.properties
+
+# --- Android / Keystores ---
+*.keystore
+*.jks
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# --- Build Outputs ---
+/apk/
+/app/build/
+/build/
+
+# --- Logs ---
+*.log
+
+# --- OS specific ---
+.DS_Store
+Thumbs.db
+
+# --- Image placeholders (Optional) ---
+# If img.png and img_1.png are just test files, keep this.
+# If they are part of the app UI, remove these lines.
+img.png
+img_1.png
+
+# --- Captures ---
+/captures/
+
+# --- External Libraries ---
+
+# /libs/
